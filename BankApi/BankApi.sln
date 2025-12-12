@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36203.30
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankApi", "BankApi.csproj", "{5F34C27A-347E-4C20-A429-E55616904DB7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankApi.Test", "..\BankApi.Test\BankApi.Test.csproj", "{29DC6A7B-2EFB-4D19-A1A4-411C68CEEBEA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5F34C27A-347E-4C20-A429-E55616904DB7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5F34C27A-347E-4C20-A429-E55616904DB7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5F34C27A-347E-4C20-A429-E55616904DB7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5F34C27A-347E-4C20-A429-E55616904DB7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{29DC6A7B-2EFB-4D19-A1A4-411C68CEEBEA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{29DC6A7B-2EFB-4D19-A1A4-411C68CEEBEA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{29DC6A7B-2EFB-4D19-A1A4-411C68CEEBEA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{29DC6A7B-2EFB-4D19-A1A4-411C68CEEBEA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FE27C57D-D695-4575-B133-24AFD613B35C}
+	EndGlobalSection
+EndGlobal
